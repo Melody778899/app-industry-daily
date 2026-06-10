@@ -26,7 +26,9 @@ reports/                                     # 生成的日报输出目录
 
 ## Cursor Automation 配置
 
-在 **Agents Window** 中创建 Automation：
+项目已预填 Automation 草稿，见 [`automation/app-industry-daily-prefill.json`](automation/app-industry-daily-prefill.json)。
+
+在 **Agents Window** 中创建 Automation（或导入上述 JSON 草稿）：
 
 | 字段 | 值 |
 |------|-----|
