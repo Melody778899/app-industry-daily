@@ -1,0 +1,22 @@
+{
+  "name": "App 行业日报每日推送",
+  "description": "每日自动检索昨日 App/小程序热点与行业大事，生成 Markdown 日报并交付",
+  "workflow": {
+    "triggers": [
+      {
+        "cron": {
+          "cron": "0 9 * * *"
+        }
+      }
+    ],
+    "actions": [],
+    "prompts": [
+      "按照项目 Skill「daily-app-industry-hotspot / 每日自动发送行业热点信息」执行：\n1. 计算昨天日期，分批 WebSearch 全网信息\n2. 提取去重，生成「昨日热门 App/小程序 TOP 10」与「昨日 App 行业重点大事 TOP 10」，每条附来源链接\n3. 按模板保存为 reports/app_industry_daily_{YYYY-MM-DD}.md\n4. 通过 deliver_attachments 将报告交付给用户"
+    ],
+    "model": "",
+    "agentOptions": {
+      "skipInstall": false
+    },
+    "memoryEnabled": true
+  }
+}
