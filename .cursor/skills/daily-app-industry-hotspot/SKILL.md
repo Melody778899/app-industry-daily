@@ -86,13 +86,19 @@ reports/app_industry_daily_{YYYY-MM-DD}.md
 
 若文件已存在，覆盖写入并在文首 `>` 引用块中追加：`更新于 {GENERATED_AT}`。
 
+保存后运行 `python3 scripts/build-viewer.py`，同步生成：
+- `viewer/` 本地预览
+- `share/` 可分享单文件站点（可上传 Netlify / 发邮件）
+- `docs/` GitHub Pages 公网站点
+
 ### 步骤 7：deliver_attachments
 
 生成文件后，**必须**在最终回复中完成交付：
 
 1. 声明报告已生成，给出完整文件路径
-2. 简要列出两个榜单各前 3 条标题
-3. 将生成的 Markdown 文件作为可交付附件呈现给用户（Automation 场景下确保写入 `reports/` 目录成功）
+2. 给出可分享地址：若已部署 GitHub Pages 则给出公网 URL；否则给出 `share/index.html` 或当期单文件路径
+3. 简要列出两个榜单各前 3 条标题
+4. 将生成的 Markdown 文件作为可交付附件呈现给用户（Automation 场景下确保写入 `reports/` 目录成功）
 
 ## 质量检查清单
 
